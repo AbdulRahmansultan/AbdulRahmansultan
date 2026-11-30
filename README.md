@@ -40,7 +40,7 @@ HTML | CSS | React.js
 SQLite | MySQL | PostgreSQL
 
 ### Tools
-Git | GitHub | VS Code | Postman
+Git | GitHub | VS Code 
 
 ---
 
