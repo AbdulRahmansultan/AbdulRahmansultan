@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Abdul Rahman Sultan</h1>
 
 <h3 align="center">
-Python Developer | AI Application Developer
+Python Full Stack Developer | AI Application Developer
 </h3>
 
 <p align="center">
