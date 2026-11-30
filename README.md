@@ -1,81 +1,80 @@
-# Hi, I'm Abdul Rahman Sultan 👋
 
-### 🤖 AI Application Developer | Python Developer | Backend Developer
+<h1 align="center">Hi 👋, I'm Abdul Rahman Sultan</h1>
 
-I'm a Computer Science graduate passionate about building AI-powered applications, intelligent automation systems, and backend solutions.
+<h3 align="center">
+Python Developer | AI Application Developer
+</h3>
 
-Currently working as a Web Developer while expanding my expertise in Python, Django, REST APIs, Large Language Models (LLMs), and AI Agent development.
-
-I enjoy transforming ideas into practical applications using modern technologies.
-
----
-
-### 🚀 Technical Skills
-
-**Programming Languages**
-- Python
-- JavaScript
-
-**AI & LLM Development**
-- Large Language Models (LLMs)
-- AI Agents
-- Google ADK
-- Ollama
-- Prompt Engineering
-
-**Backend Development**
-- Django
-- Django REST Framework
-- FastAPI
-- Flask
-- REST APIs
-
-**Frontend Development**
-- React.js
-- HTML5
-- CSS3
-
-**Databases & Tools**
-- SQLite
-- MySQL
-- Git & GitHub
-- VS Code
+<p align="center">
+Building AI-powered applications, intelligent agents, and scalable backend solutions.
+</p>
 
 ---
 
-### 💻 Featured Projects
+## 👨‍💻 About Me
 
-**1. DevGen AI**
-- AI-powered backend API project generator.
-- Designed to generate complete backend project files from natural-language prompts.
-- Built with Python, React, FastAPI, and LLM integrations.
-
-**2. React Projects**
-- Collection of React applications.
-- Practicing React components, hooks, state management, and UI development.
-
-**3. Django Applications**
-- Backend projects using Python and Django.
-- Exploring database operations, authentication, and REST API development.
+- 💻 Working as a Web Developer at VF Web Media.
+- 🐍 Focused on Python and Django backend development.
+- 🤖 Interested in AI, Generative AI, LLMs, and AI Agents.
+- ⚙️ Building REST APIs and AI-powered applications.
+- 🌱 Continuously learning and improving my development skills.
+- 🎯 Interested in Python Developer and AI Application Developer opportunities.
 
 ---
 
-### 🌱 Currently Learning
+## 🛠️ Technical Skills
 
-- AI Agent Development
-- LLM Application Development
-- Retrieval-Augmented Generation (RAG)
-- Advanced Python
-- Django REST Framework
-- AI-powered automation
+### Programming Languages
+Python | JavaScript | SQL
+
+### Backend Development
+Django | Django REST Framework | Flask | FastAPI
+
+### AI & Generative AI
+LLMs | AI Agents | Google ADK | Ollama | Prompt Engineering
+
+### Frontend Development
+HTML | CSS | React.js
+
+### Databases
+SQLite | MySQL | PostgreSQL
+
+### Tools
+Git | GitHub | VS Code | Postman
 
 ---
 
-### 🤝 Connect With Me
+## 🚀 Featured Projects
 
+### 🤖 DevGen AI
+An AI-powered application designed to generate complete backend API projects from natural language prompts.
+
+**Technologies:** Python, FastAPI, React, Google ADK, Ollama
+
+### 🧠 AI Agent Projects
+AI-powered applications exploring intelligent agents, LLM integration, and automated workflows.
+
+### 🌐 Django Projects
+Backend applications and REST APIs developed using Python and Django.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdulRahmansultan&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulRahmansultan&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/abdul-rahman-sultan-2b378a280
 - GitHub: https://github.com/AbdulRahmansultan
-- LinkedIn: https://www.linkedin.com/in/abdul-rahman-sultan-2b378a280/
 
 ---
 
-⭐ Always learning, building, and exploring AI technologies.
+<p align="center">
+  <b>Building. Learning. Improving. 🚀</b>
+</p>
