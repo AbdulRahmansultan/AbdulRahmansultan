@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Abdul Rahman Sultan - Python and AI Application Developer" />
+</p>
+
+
 <h1 align="center">Hi 👋, I'm Abdul Rahman Sultan</h1>
 
 <h3 align="center">
